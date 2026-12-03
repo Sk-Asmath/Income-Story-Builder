@@ -1,0 +1,40 @@
+{
+  "receipts": [
+    {
+      "id": "R1",
+      "source_id": "receipt_r1",
+      "source_type": "receipt",
+      "source_ref": "image-region-1",
+      "date": "2026-09-11",
+      "amount_display": "₹2,000",
+      "amount_paise": 200000,
+      "description": "Repair job",
+      "category": "repair"
+    },
+    {
+      "id": "R2",
+      "source_id": "receipt_r2",
+      "source_type": "receipt",
+      "source_ref": "image-region-2",
+      "date": null,
+      "amount_display": "₹650",
+      "amount_paise": 65000,
+      "description": "Home-based sale",
+      "category": "home-based sale"
+    }
+  ],
+  "voice": [
+    {
+      "id": "V1",
+      "source_id": "voice_v1",
+      "source_type": "voice",
+      "source_ref": "transcript-span-1",
+      "transcript": "आज 12 सितंबर को ट्यूशन के ₹800 मिले।",
+      "date": "2026-09-12",
+      "amount_display": "₹800",
+      "amount_paise": 80000,
+      "description": "Tutoring session",
+      "category": "tutoring"
+    }
+  ]
+}

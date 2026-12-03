@@ -1,0 +1,11 @@
+row_id,date,direction,description,amount,currency,source
+C01,2026-09-01,credit,Tutoring session,"₹1,000",INR,csv_sep_2026
+C02,2026-09-05,credit,Delivery shift,"₹1,500",INR,csv_sep_2026
+C03,2026-09-06,debit,Work supplies,"₹300",INR,csv_sep_2026
+C04,2026-09-10,credit,Repair job,"₹2,000",INR,csv_sep_2026
+C05,2026-09-15,credit,Tutoring session,"₹750",INR,csv_sep_2026
+C06,2026-09-20,credit,Cash work,"₹1,200",INR,csv_sep_2026
+C07,2026-09-25,credit,Home-based sale,"₹500",INR,csv_sep_2026
+C08,2026-09-28,credit,Self transfer,"₹900",INR,csv_sep_2026
+C09,2026-09-30,credit,Delivery shift,"₹1,800",INR,csv_sep_2026
+C10,2026-09-32,credit,Other service,"₹700",INR,csv_sep_2026
